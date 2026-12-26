@@ -29,3 +29,6 @@ credentials*
 
 .venv/
 __pycache__/
+.hyperframes/
+assets/*.wav
+assets/logo.png
