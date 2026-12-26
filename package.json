@@ -1,0 +1,24 @@
+{
+  "description": "Quran Media Corner HyperFrames + Tailwind 4K lesson/recitation production",
+  "devDependencies": {
+    "hyperframes": "0.10.75",
+    "tailwindcss": "^4.3.5"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "quran-hyperframes",
+  "private": true,
+  "scripts": {
+    "check": "npx --yes hyperframes@0.10.75 check",
+    "dev": "npx --yes hyperframes@0.10.75 preview",
+    "doctor": "npx --yes hyperframes@0.10.75 doctor",
+    "lint": "npx --yes hyperframes@0.10.75 lint",
+    "render": "npx --yes hyperframes@0.10.75 render",
+    "render:lesson10": "npx --yes hyperframes@0.10.75 render --composition compositions/lesson10-similar-letters.html --output renders/lesson10-similar-letters.mp4",
+    "check:all": "bash scripts/check.sh",
+    "render:template": "bash scripts/render.sh"
+  },
+  "type": "module",
+  "version": "0.2.0"
+}
