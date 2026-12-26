@@ -1,0 +1,117 @@
+<!doctype html><html><head><meta charset="UTF-8"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>@font-face{font-family:'NotoNaskh';src:url('../assets/NotoNaskhArabic-Bold.ttf')}
+*{margin:0;padding:0;box-sizing:border-box} html,body{width:1080px;height:1920px;overflow:hidden;font-family:sans-serif}
+.scene{position:absolute;inset:0;opacity:0;text-align:center}
+.brand{position:absolute;top:105px;left:0;right:0;display:flex;gap:18px;align-items:center;justify-content:center;font-size:27px;letter-spacing:6px;z-index:5}
+.brand img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.kicker{position:absolute;left:0;right:0;font-size:34px;letter-spacing:8px;z-index:5}
+.hero{position:absolute;left:80px;right:80px;border-radius:44px;padding:52px 40px;z-index:4}
+.arabic{font-family:'NotoNaskh',serif;direction:rtl;line-height:1.6}
+.line{height:5px;margin:28px auto;width:72%;transform-origin:right}
+.eng{font-size:44px;line-height:1.3}
+.words{display:flex;flex-direction:row-reverse;gap:14px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.word{border:2px solid rgba(255,255,255,.25);border-radius:20px;padding:14px 16px;min-width:128px}
+.wa{font-family:'NotoNaskh',serif;direction:rtl;font-size:52px;line-height:1.5}
+.wt{font-size:24px;font-style:italic;opacity:.85} .wm{font-size:27px;font-weight:700;margin-top:4px}
+.caption{position:absolute;left:70px;right:70px;font-size:58px;font-weight:800;line-height:1.25;z-index:5}
+.cta{position:absolute;left:0;right:0;font-size:30px;letter-spacing:6px;z-index:5}
+.icon{width:76px;height:76px;position:absolute;z-index:6}
+
+body{background:#0a0908;color:#f3ead9}
+.brand{color:#cd8f4e}.brand img{border:3px solid #cd8f4e;border-radius:14px}
+.rail{position:absolute;top:215px;left:60px;right:60px;display:flex;justify-content:space-between;font-size:25px;letter-spacing:3px;color:#8a7a63;z-index:6}
+.rail .on{color:#ffb45e;font-weight:800}
+.railbar{position:absolute;top:262px;left:60px;right:60px;height:6px;background:#33291d;z-index:6}.railbar i{display:block;height:100%;background:#cd8f4e}
+.kicker{top:330px;color:#ffb45e;text-align:left;left:80px;right:auto;font-weight:800}
+.hero{top:440px;left:70px;right:70px;background:#171310;border:2px solid #6e4f2a;border-left:14px solid #cd8f4e;border-radius:18px;text-align:left}
+.arabic{font-size:104px;color:#fff3df;text-align:right}.line{background:#cd8f4e;margin-left:0}.eng{color:#d8c9ae}
+.caption{top:1420px;text-align:left;left:80px}.caption b{color:#ffb45e;background:rgba(205,143,78,.2);padding:0 14px;border-radius:12px}
+.cta{top:1600px;color:#a68d68;text-align:left;left:80px}
+.panel{position:absolute;left:70px;right:70px;top:1240px;background:#1e1812;border:2px solid #57402a;border-radius:16px;padding:22px 30px;font-size:30px;color:#cbb894}
+.warn{position:absolute;left:0;right:0;top:0;height:14px;background:#b3352c}
+.icon{color:#ffb45e}.i1{top:1125px;left:90px}.i2{top:1125px;right:90px}.i3{top:1125px;left:50%;margin-left:-38px}
+.word{background:#241b12;border-color:#6e4f2a}.wm{color:#ffb45e}
+.bignum{position:absolute;right:60px;top:300px;font-family:Georgia,serif;font-size:150px;color:rgba(205,143,78,.35)}
+</style></head><body>
+<div id="root" data-composition-id="sample3v2-tajweed" data-start="0" data-duration="26.0" data-width="1080" data-height="1920">
+<audio id="narration" src="../assets/sample3-tajweed.wav" data-start="0" data-duration="26.0" data-track-index="10"></audio>
+<section class="scene clip" id="s0" data-start="0" data-duration="4.2" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="on">RULES</span><span class="">IZHAR</span><span class="">IDGHAM</span><span class="">IQLAB</span><span class="">IKHFA</span><span class="">SHARE</span></div><div class="railbar"><i style="width:16%"></i></div>
+<div class="kicker">TAJWEED</div>
+<div class="hero"><div class="arabic">نْ</div><div class="line"></div><div class="eng">Noon Sakinah — four rules</div><div class="words"><div class="word"><div class="wa">نْ</div><div class="wt">noon sakinah</div><div class="wm">still noon</div></div></div></div>
+<div class="caption">Four <b>rules</b> to know</div>
+<div class="cta">TAJWEED · QMC</div></section>
+<section class="scene clip" id="s1" data-start="4.2" data-duration="4.6" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="">RULES</span><span class="on">IZHAR</span><span class="">IDGHAM</span><span class="">IQLAB</span><span class="">IKHFA</span><span class="">SHARE</span></div><div class="railbar"><i style="width:33%"></i></div>
+<div class="kicker">1 · IZHAR — CLEAR</div>
+<div class="hero"><div class="arabic">عَنْهُ مَالُهُ</div><div class="line"></div><div class="eng">111:2 · noon + throat letter</div><div class="words"><div class="word"><div class="wa">عَنْهُ</div><div class="wt">anhu</div><div class="wm">him</div></div><div class="word"><div class="wa">مَالُهُ</div><div class="wt">maluhu</div><div class="wm">his wealth</div></div></div></div>
+<div class="caption">Pronounce <b>clearly</b></div>
+<div class="cta">TAJWEED · QMC</div></section>
+<section class="scene clip" id="s2" data-start="8.8" data-duration="4.2" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="">RULES</span><span class="">IZHAR</span><span class="on">IDGHAM</span><span class="">IQLAB</span><span class="">IKHFA</span><span class="">SHARE</span></div><div class="railbar"><i style="width:50%"></i></div>
+<div class="kicker">2 · IDGHAM — MERGE</div>
+<div class="hero"><div class="arabic">فَمَنْ يَعْمَلْ</div><div class="line"></div><div class="eng">99:7 · noon merges into ya</div><div class="words"><div class="word"><div class="wa">فَمَنْ</div><div class="wt">faman</div><div class="wm">So whoever</div></div><div class="word"><div class="wa">يَعْمَلْ</div><div class="wt">ya'mal</div><div class="wm">does</div></div></div></div>
+<div class="caption">Merge it <b>smoothly</b></div>
+<div class="cta">TAJWEED · QMC</div></section>
+<section class="scene clip" id="s3" data-start="13.0" data-duration="4.6" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="">RULES</span><span class="">IZHAR</span><span class="">IDGHAM</span><span class="on">IQLAB</span><span class="">IKHFA</span><span class="">SHARE</span></div><div class="railbar"><i style="width:66%"></i></div>
+<div class="kicker">3 · IQLAB — CHANGE</div>
+<div class="hero"><div class="arabic">مِنْ بَعْدِ</div><div class="line"></div><div class="eng">2:27 · noon becomes meem</div><div class="words"><div class="word"><div class="wa">مِنْ</div><div class="wt">min</div><div class="wm">from</div></div><div class="word"><div class="wa">بَعْدِ</div><div class="wt">ba'di</div><div class="wm">after</div></div></div></div>
+<div class="caption">Change to <b>Meem</b></div>
+<div class="cta">TAJWEED · QMC</div></section>
+<section class="scene clip" id="s4" data-start="17.6" data-duration="4.6" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="">RULES</span><span class="">IZHAR</span><span class="">IDGHAM</span><span class="">IQLAB</span><span class="on">IKHFA</span><span class="">SHARE</span></div><div class="railbar"><i style="width:83%"></i></div>
+<div class="kicker">4 · IKHFA — HIDE</div>
+<div class="hero"><div class="arabic">مِنْ شَرِّ</div><div class="line"></div><div class="eng">113:2 · hidden with ghunnah</div><div class="words"><div class="word"><div class="wa">مِنْ</div><div class="wt">min</div><div class="wm">From</div></div><div class="word"><div class="wa">شَرِّ</div><div class="wt">sharri</div><div class="wm">(the) evil</div></div></div></div>
+<div class="caption">Hide with <b>ghunnah</b></div>
+<div class="cta">TAJWEED · QMC</div></section>
+<section class="scene clip" id="s5" data-start="22.200000000000003" data-duration="3.8" data-track-index="1">
+<div class="warn"></div><div class="bignum">4</div><div class="panel card">SOURCE CHECK · quran.ai verified example · word meanings below</div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 21h14M12 6l-5 0 5 0 5 0"/><path d="M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12.5 2.5 2.5L16 9.5"/></svg><svg class="icon i3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+<div class="rail"><span class="">RULES</span><span class="">IZHAR</span><span class="">IDGHAM</span><span class="">IQLAB</span><span class="">IKHFA</span><span class="on">SHARE</span></div><div class="railbar"><i style="width:100%"></i></div>
+<div class="kicker">MASTER TAJWEED</div>
+<div class="hero"><div class="arabic">نْ</div><div class="line"></div><div class="eng">Quran Media Corner</div><div class="words"><div class="word"><div class="wa">مِنْ</div><div class="wt">min</div><div class="wm">from</div></div><div class="word"><div class="wa">شَرِّ</div><div class="wt">sharri</div><div class="wm">evil</div></div></div></div>
+<div class="caption">Step by <b>step</b></div>
+<div class="cta">TAJWEED · QMC</div></section>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+document.querySelectorAll('.scene').forEach(s=>{
+ const st=parseFloat(s.dataset.start),d=parseFloat(s.dataset.duration),sp=0.95;
+ tl.fromTo(s,{opacity:0},{opacity:1,duration:.5*sp},st);
+ tl.fromTo(s.querySelector('.brand'),{opacity:0,y:-24},{opacity:1,y:0,duration:.5*sp},st+.05);
+ const k=s.querySelector('.kicker'); if(k) tl.fromTo(k,{opacity:0,scale:.92},{opacity:1,duration:.6*sp},st+.15);
+ s.querySelectorAll('.ring,.hex,.orbit').forEach((r,j)=>tl.fromTo(r,{scale:.8,opacity:0,rotation:-16},{scale:1,opacity:1,rotation:14,duration:d,ease:'none'},st));
+ s.querySelectorAll('.glow').forEach(g=>tl.fromTo(g,{scale:.9,opacity:.5},{scale:1.12,opacity:1,duration:d/2,yoyo:true,repeat:1,ease:'sine.inOut'},st));
+ s.querySelectorAll('.panel,.card').forEach((p,j)=>tl.fromTo(p,{opacity:0,x:j%2?90:-90},{opacity:1,x:0,duration:.6*sp,ease:'power3.out'},st+.2+j*.18));
+ tl.fromTo(s.querySelector('.hero'),{opacity:0,y:60,scale:.96},{opacity:1,y:0,scale:1,duration:.7*sp,ease:'power3.out'},st+.25);
+ tl.fromTo(s.querySelectorAll('.tile'),{opacity:0,y:70,rotationX:70},{opacity:1,y:0,rotationX:0,duration:.5,stagger:.22,ease:'back.out(1.6)'},st+.5);
+ const ln=s.querySelector('.line'); if(ln) tl.fromTo(ln,{scaleX:0},{scaleX:1,duration:.9*sp,ease:'power2.inOut'},st+.7);
+ // word-by-word meaning sync highlight, RTL right-to-left visual order via flex row-reverse
+ const ws=s.querySelectorAll('.word'); const step=Math.max(.55,(d-1.6)/Math.max(ws.length,1));
+ ws.forEach((w,j)=>{
+   tl.fromTo(w,{opacity:.35,y:24},{opacity:1,y:0,duration:.4},st+.8+j*step*.55);
+   tl.to(w,{backgroundColor:'rgba(240,217,138,.28)',borderColor:'#f0d98a',scale:1.07,duration:.28},st+.9+j*step);
+   tl.to(w,{scale:1,duration:.28},st+.9+j*step+step*.7);
+ });
+ tl.fromTo(s.querySelector('.eng'),{opacity:0,y:26},{opacity:1,y:0,duration:.5*sp},st+1.0);
+ tl.fromTo(s.querySelector('.caption'),{opacity:0,y:36},{opacity:1,y:0,duration:.5*sp},st+1.35);
+ s.querySelectorAll('.icon').forEach((ic,j)=>tl.fromTo(ic,{opacity:0,scale:.6,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.55,ease:'back.out(2)'},st+.35+j*.2));
+ const rb=s.querySelector('.railbar i'); if(rb) tl.fromTo(rb,{scaleX:0},{scaleX:1,transformOrigin:'left',duration:.8},st+.2);
+ tl.to(s,{opacity:0,duration:.45},st+d-.45);
+});
+tl.to({ },{duration:26.0},0);
+window.__timelines=window.__timelines||{};window.__timelines['sample3v2-tajweed']=tl;
+</script></body></html>

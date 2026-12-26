@@ -1,0 +1,115 @@
+<!doctype html><html><head><meta charset="UTF-8"/>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.2.4/dist/index.global.js"></script>
+<style>@font-face{font-family:'NotoNaskh';src:url('../assets/NotoNaskhArabic-Bold.ttf')}
+*{margin:0;padding:0;box-sizing:border-box} html,body{width:1080px;height:1920px;overflow:hidden;font-family:sans-serif}
+.scene{position:absolute;inset:0;opacity:0;text-align:center}
+.brand{position:absolute;top:105px;left:0;right:0;display:flex;gap:18px;align-items:center;justify-content:center;font-size:27px;letter-spacing:6px;z-index:5}
+.brand img{width:64px;height:64px;border-radius:50%;object-fit:cover}
+.kicker{position:absolute;left:0;right:0;font-size:34px;letter-spacing:8px;z-index:5}
+.hero{position:absolute;left:80px;right:80px;border-radius:44px;padding:52px 40px;z-index:4}
+.arabic{font-family:'NotoNaskh',serif;direction:rtl;line-height:1.6}
+.line{height:5px;margin:28px auto;width:72%;transform-origin:right}
+.eng{font-size:44px;line-height:1.3}
+.words{display:flex;flex-direction:row-reverse;gap:14px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.word{border:2px solid rgba(255,255,255,.25);border-radius:20px;padding:14px 16px;min-width:128px}
+.wa{font-family:'NotoNaskh',serif;direction:rtl;font-size:52px;line-height:1.5}
+.wt{font-size:24px;font-style:italic;opacity:.85} .wm{font-size:27px;font-weight:700;margin-top:4px}
+.caption{position:absolute;left:70px;right:70px;font-size:58px;font-weight:800;line-height:1.25;z-index:5}
+.cta{position:absolute;left:0;right:0;font-size:30px;letter-spacing:6px;z-index:5}
+.icon{width:76px;height:76px;position:absolute;z-index:6}
+
+body{background:#141a26;color:#eef2f8}
+#gridbg{position:absolute;inset:0;background-image:linear-gradient(rgba(96,165,250,.16) 2px,transparent 2px),linear-gradient(90deg,rgba(96,165,250,.16) 2px,transparent 2px);background-size:120px 120px}
+.brand{color:#7cc4ff}.brand img{border:3px solid #38bdf8}
+.kicker{top:290px;color:#7cc4ff;font-weight:800}
+.hero{top:400px;background:rgba(30,41,59,.94);border:3px solid #38bdf8;border-radius:28px;box-shadow:0 24px 70px rgba(0,0,0,.5)}
+.arabic{font-size:88px;color:#ffffff}.line{background:linear-gradient(90deg,#38bdf8,#ff7a1a)}.eng{color:#cbd5e1}
+.tiles{display:flex;flex-direction:row-reverse;gap:18px;justify-content:center;margin-top:26px}
+.tile{font-family:'NotoNaskh',serif;font-size:92px;width:150px;height:170px;line-height:170px;background:#0f172a;border:3px solid #38bdf8;border-radius:24px;color:#fff;box-shadow:0 10px 0 #0369a1}
+.caption{top:1430px}.caption b{color:#fff;background:#ff7a1a;padding:2px 20px;border-radius:999px}
+.cta{top:1610px;color:#94a3b8}
+.icon{color:#7cc4ff}.i1{top:195px;left:80px}.i2{top:195px;right:80px}
+.word{background:#0f172a;border-color:#38bdf8}.wm{color:#7cc4ff}
+.orbit{position:absolute;left:50%;top:800px;width:960px;height:960px;border:3px dashed rgba(56,189,248,.45);border-radius:50%;transform:translate(-50%,-50%)}
+</style></head><body>
+<div id="root" data-composition-id="sample3v2-lesson10" data-start="0" data-duration="26.0" data-width="1080" data-height="1920">
+<audio id="narration" src="../assets/sample3-lesson10.wav" data-start="0" data-duration="26.0" data-track-index="10"></audio>
+<section class="scene clip" id="s0" data-start="0" data-duration="4.2" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">LESSON 10</div>
+<div class="hero"><div class="arabic">ب ت ث</div><div class="tiles"><div class="tile">ب</div><div class="tile">ت</div><div class="tile">ث</div></div><div class="line"></div><div class="eng">Similar Looking Letters</div><div class="words"><div class="word"><div class="wa">بِسْمِ</div><div class="wt">bis'mi</div><div class="wm">In the name</div></div></div></div>
+<div class="caption">Dots change the <b>sound</b></div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+<section class="scene clip" id="s1" data-start="4.2" data-duration="4.6" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">ONE SHAPE</div>
+<div class="hero"><div class="arabic">ب ت ث</div><div class="tiles"><div class="tile">ب</div><div class="tile">ت</div><div class="tile">ث</div></div><div class="line"></div><div class="eng">Ba · Ta · Tha</div><div class="words"><div class="word"><div class="wa">بِسْمِ</div><div class="wt">bis'mi</div><div class="wm">In the name</div></div><div class="word"><div class="wa">اللَّهِ</div><div class="wt">l-lahi</div><div class="wm">of Allah</div></div></div></div>
+<div class="caption">Count the <b>dots</b></div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+<section class="scene clip" id="s2" data-start="8.8" data-duration="4.2" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">ONE SHAPE</div>
+<div class="hero"><div class="arabic">ج ح خ</div><div class="tiles"><div class="tile">ج</div><div class="tile">ح</div><div class="tile">خ</div></div><div class="line"></div><div class="eng">Jeem · Ha · Kha</div><div class="words"><div class="word"><div class="wa">الْكَوْثَرَ</div><div class="wt">l-kawthara</div><div class="wm">Al-Kauthar</div></div></div></div>
+<div class="caption">Inside, none, <b>above</b></div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+<section class="scene clip" id="s3" data-start="13.0" data-duration="4.6" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">TEETH & BOWLS</div>
+<div class="hero"><div class="arabic">س ش ص ض</div><div class="tiles"><div class="tile">س</div><div class="tile">ش</div><div class="tile">ص</div><div class="tile">ض</div></div><div class="line"></div><div class="eng">Seen · Sheen · Saad · Daad</div><div class="words"><div class="word"><div class="wa">صَدْرَكَ</div><div class="wt">sadraka</div><div class="wm">your breast</div></div></div></div>
+<div class="caption">Dots make the <b>difference</b></div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+<section class="scene clip" id="s4" data-start="17.6" data-duration="4.6" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">DEEP BOWLS</div>
+<div class="hero"><div class="arabic">ف ق</div><div class="tiles"><div class="tile">ف</div><div class="tile">ق</div></div><div class="line"></div><div class="eng">Faa · Qaaf</div><div class="words"><div class="word"><div class="wa">قُلْ</div><div class="wt">qul</div><div class="wm">Say</div></div><div class="word"><div class="wa">فَمَنْ</div><div class="wt">faman</div><div class="wm">So whoever</div></div></div></div>
+<div class="caption">One dot, <b>two dots</b></div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+<section class="scene clip" id="s5" data-start="22.200000000000003" data-duration="3.8" data-track-index="1">
+<div id="gridbg"></div><div class="orbit"></div><svg class="icon i1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><svg class="icon i2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M12 4v16M9 20h6"/></svg>
+<div class="brand"><img src="../assets/logo.png"/><span>QURAN MEDIA CORNER</span></div>
+
+<div class="kicker">READ WITH CONFIDENCE</div>
+<div class="hero"><div class="arabic">ب ت ث</div><div class="tiles"><div class="tile">ب</div><div class="tile">ت</div><div class="tile">ث</div></div><div class="line"></div><div class="eng">Quran Media Corner</div><div class="words"><div class="word"><div class="wa">بِسْمِ</div><div class="wt">bis'mi</div><div class="wm">In the name</div></div></div></div>
+<div class="caption">Look at <b>dots</b> first</div>
+<div class="cta">LEARN ARABIC · QMC</div></section>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+document.querySelectorAll('.scene').forEach(s=>{
+ const st=parseFloat(s.dataset.start),d=parseFloat(s.dataset.duration),sp=0.75;
+ tl.fromTo(s,{opacity:0},{opacity:1,duration:.5*sp},st);
+ tl.fromTo(s.querySelector('.brand'),{opacity:0,y:-24},{opacity:1,y:0,duration:.5*sp},st+.05);
+ const k=s.querySelector('.kicker'); if(k) tl.fromTo(k,{opacity:0,scale:.92},{opacity:1,duration:.6*sp},st+.15);
+ s.querySelectorAll('.ring,.hex,.orbit').forEach((r,j)=>tl.fromTo(r,{scale:.8,opacity:0,rotation:-16},{scale:1,opacity:1,rotation:14,duration:d,ease:'none'},st));
+ s.querySelectorAll('.glow').forEach(g=>tl.fromTo(g,{scale:.9,opacity:.5},{scale:1.12,opacity:1,duration:d/2,yoyo:true,repeat:1,ease:'sine.inOut'},st));
+ s.querySelectorAll('.panel,.card').forEach((p,j)=>tl.fromTo(p,{opacity:0,x:j%2?90:-90},{opacity:1,x:0,duration:.6*sp,ease:'power3.out'},st+.2+j*.18));
+ tl.fromTo(s.querySelector('.hero'),{opacity:0,y:60,scale:.96},{opacity:1,y:0,scale:1,duration:.7*sp,ease:'power3.out'},st+.25);
+ tl.fromTo(s.querySelectorAll('.tile'),{opacity:0,y:70,rotationX:70},{opacity:1,y:0,rotationX:0,duration:.5,stagger:.22,ease:'back.out(1.6)'},st+.5);
+ const ln=s.querySelector('.line'); if(ln) tl.fromTo(ln,{scaleX:0},{scaleX:1,duration:.9*sp,ease:'power2.inOut'},st+.7);
+ // word-by-word meaning sync highlight, RTL right-to-left visual order via flex row-reverse
+ const ws=s.querySelectorAll('.word'); const step=Math.max(.55,(d-1.6)/Math.max(ws.length,1));
+ ws.forEach((w,j)=>{
+   tl.fromTo(w,{opacity:.35,y:24},{opacity:1,y:0,duration:.4},st+.8+j*step*.55);
+   tl.to(w,{backgroundColor:'rgba(240,217,138,.28)',borderColor:'#f0d98a',scale:1.07,duration:.28},st+.9+j*step);
+   tl.to(w,{scale:1,duration:.28},st+.9+j*step+step*.7);
+ });
+ tl.fromTo(s.querySelector('.eng'),{opacity:0,y:26},{opacity:1,y:0,duration:.5*sp},st+1.0);
+ tl.fromTo(s.querySelector('.caption'),{opacity:0,y:36},{opacity:1,y:0,duration:.5*sp},st+1.35);
+ s.querySelectorAll('.icon').forEach((ic,j)=>tl.fromTo(ic,{opacity:0,scale:.6,rotation:-12},{opacity:1,scale:1,rotation:0,duration:.55,ease:'back.out(2)'},st+.35+j*.2));
+ const rb=s.querySelector('.railbar i'); if(rb) tl.fromTo(rb,{scaleX:0},{scaleX:1,transformOrigin:'left',duration:.8},st+.2);
+ tl.to(s,{opacity:0,duration:.45},st+d-.45);
+});
+tl.to({ },{duration:26.0},0);
+window.__timelines=window.__timelines||{};window.__timelines['sample3v2-lesson10']=tl;
+</script></body></html>
