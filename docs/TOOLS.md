@@ -71,3 +71,30 @@ npx remotion studio   # preview
 ```
 
 Same locked sizes/palette/motion as HyperFrames; label renderer per video.
+
+## Boss breakdown applied 2026-12-27
+
+Full record: `docs/SETUP-BREAKDOWN.md` (checklists: `requirements.txt`,
+`package.json` `quranSetupChecklist`, `scripts/check-setup.sh|.ps1`).
+
+- Engines: Remotion, Video Shotcraft (transitions), HyperFrames,
+  Motion Skills (calm pacing), Motion Canvas.
+- Audio: FFmpeg **-14 LUFS, 48 kHz stereo AAC 192 kbps**; Whisper word
+  timestamps → UTF-8 SRT (locally faster-whisper in `.venv`);
+  edge-tts / Kokoro-82M / Piper, narrator Charon for C03;
+  **auto-editor skipped on recitations**.
+- Graphics: ImageMagick, Inkscape, Lucide (2,181 SVGs, one library per
+  frame, never over Quranic text), Canva, Drive 4K masters. SEO: vidIQ.
+- Languages: TS/TSX, JS, Python, HTML5, CSS3 (RTL, Nastaleeq lh 1.6–1.9),
+  SVG (geometric watermarks, golden glow rings), JSON, SRT.
+- Libraries: React, Tailwind, Pillow, pydub (50 ms RMS dip ayah alignment),
+  MoviePy, NumPy, lucide-react.
+- Fonts: KFGQPC Uthmanic HAFS `qpc-hafs.ttf` (missing locally, label
+  substitute), Jameel Noori Nastaleeq (installed).
+- **Excluded: OpenMontage, MotionClone, OpenMotion.**
+- **Edition conflict:** breakdown `quran-uthmani`/`en.sahih`/`en.muyassar`
+  vs locked `ar-indopak`/`en-abdel-haleem` — Boss ruling pending, locked
+  set stays, never silently switch.
+- Local venv `.venv`: pydub 0.25.1, moviepy 2.2.1, edge-tts 7.4.3,
+  Pillow 11.3.0, NumPy 2.5.5, faster-whisper 1.2.1 (verified 2026-12-27).
+  Missing here: ImageMagick, Inkscape, Kokoro/Piper, KFGQPC font.

@@ -17,8 +17,60 @@
     "render": "npx --yes hyperframes@0.10.75 render",
     "render:lesson10": "npx --yes hyperframes@0.10.75 render --composition compositions/lesson10-similar-letters.html --output renders/lesson10-similar-letters.mp4",
     "check:all": "bash scripts/check.sh",
-    "render:template": "bash scripts/render.sh"
+    "render:template": "bash scripts/render.sh",
+    "check:setup": "bash scripts/check-setup.sh"
   },
   "type": "module",
-  "version": "0.2.0"
+  "version": "0.3.0",
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.290",
+    "@remotion/cli": "4.0.290",
+    "lucide-react": "^0.460.0",
+    "gsap": "^3.15.0"
+  },
+  "quranSetupChecklist": {
+    "note": "Boss breakdown applied 2026-12-27; see docs/SETUP-BREAKDOWN.md. deps above are checklist - npm install before Remotion use; hyperframes/tailwind pinned in devDependencies.",
+    "engines": [
+      "Remotion",
+      "Video Shotcraft (transitions)",
+      "HyperFrames",
+      "Motion Skills (calm pacing)",
+      "Motion Canvas"
+    ],
+    "audio": "FFmpeg -14 LUFS 48kHz stereo AAC 192kbps; Whisper word timestamps -> UTF-8 SRT; edge-tts/Kokoro-82M/Piper, narrator Charon C03; auto-editor SKIPPED on recitations",
+    "graphics": [
+      "ImageMagick",
+      "Inkscape",
+      "Lucide 2181 SVGs one library per frame",
+      "Canva",
+      "Google Drive 4K masters"
+    ],
+    "seo": "vidIQ",
+    "excluded": [
+      "OpenMontage",
+      "MotionClone",
+      "OpenMotion"
+    ],
+    "languages": [
+      "TypeScript/TSX",
+      "JavaScript",
+      "Python",
+      "HTML5",
+      "CSS3",
+      "SVG",
+      "JSON",
+      "SRT UTF-8"
+    ],
+    "fonts": {
+      "arabic": "KFGQPC Uthmanic HAFS qpc-hafs.ttf 400 RTL",
+      "urdu": "Jameel Noori Nastaleeq line-height 1.6-1.9"
+    },
+    "editions": {
+      "locked": "ar-indopak / en-abdel-haleem",
+      "breakdown": "quran-uthmani / en.sahih / en.muyassar",
+      "status": "Boss ruling pending - do NOT silently switch"
+    }
+  }
 }

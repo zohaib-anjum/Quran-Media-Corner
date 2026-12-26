@@ -1,0 +1,14 @@
+# Quran Media Corner — Python production deps
+# Install in a venv only:  python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+# Verified installed 2026-12-27 in repo .venv (Python 3.12.3).
+Pillow==11.3.0
+numpy==2.5.5
+pydub==0.25.1
+moviepy==2.2.1
+edge-tts==7.4.3
+# Whisper word timestamps -> SRT. faster-whisper (CTranslate2) instead of
+# openai-whisper/torch: same job, far lighter on low-RAM machines.
+faster-whisper==1.2.1
+# Optional / Boss-PC (not installed here): kokoro-onnx, piper-tts
+# kokoro-onnx
+# piper-tts
