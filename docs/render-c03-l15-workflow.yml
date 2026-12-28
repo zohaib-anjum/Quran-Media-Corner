@@ -1,0 +1,64 @@
+name: Render QMC C03 Lesson 15 (4K 60fps)
+
+on:
+  workflow_dispatch:
+
+# Hardening vs pasted version: least-privilege token, asset preflight, curl --fail.
+# Font licensing: KFGQPC Uthmanic Hafs EULA permits free use/copy/distribute,
+# no sale/modification. Jameel Noori Nastaleeq licence is unverified/freeware;
+# download is optional (|| true) and falls back to serif. Font URLs track
+# mutable branches with no checksum - pin/verify before production use.
+permissions:
+  contents: read
+
+jobs:
+  render-4k:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preflight - required assets
+        run: |
+          missing=0
+          for f in assets/kasra_medallion.jpg assets/rahmah_medallion.jpg assets/c03_l15_kasra_narration.wav; do
+            if [ ! -s "$f" ]; then echo "::error::Missing required asset: $f"; missing=1; fi
+          done
+          exit $missing
+
+      - name: Install FFmpeg & Fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fontconfig fonts-noto-core
+          mkdir -p assets/fonts
+          curl --fail -L -o assets/fonts/qpc-hafs.ttf "https://raw.githubusercontent.com/quran/quran.com-frontend-next/master/public/fonts/quran/hafs/uthmanic_hafs/UthmanicHafs1Ver18.ttf"
+          curl --fail -L -o assets/fonts/jameel-noori-nastaleeq.ttf "https://raw.githubusercontent.com/tariq-abdullah/jameel-noori-nastaleeq/master/Jameel%20Noori%20Nastaleeq%20Regular.ttf" || true
+
+      - name: Setup Python & Playwright
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install playwright
+          playwright install chromium
+
+      - name: Normalize Audio (-14 LUFS, 48kHz Stereo AAC 192k)
+        run: |
+          ffmpeg -y -i assets/c03_l15_kasra_narration.wav \
+            -af "loudnorm=I=-14:TP=-1.5:LRA=11" \
+            -ar 48000 -ac 2 -c:a aac -b:a 192k \
+            assets/narration_norm.m4a
+
+      - name: Render 4K 60fps MP4 & 4K PNG Thumbnail
+        run: python3 render_c03_l15.py
+
+      - name: Upload Uncompressed 4K Deliverables
+        uses: actions/upload-artifact@v4
+        with:
+          name: Course-03-Lesson-15-Kasra-Zer-4K
+          path: |
+            output/Course 03 - Lesson 15 - Kasra (Zer) - Short.mp4
+            output/Course 03 - Lesson 15 - Kasra (Zer) - Thumbnail.png
+          compression-level: 0
